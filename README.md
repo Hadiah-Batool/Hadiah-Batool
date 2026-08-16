@@ -27,7 +27,7 @@
 
 <!-- ─── TYPING SVG ─────────────────────────────────────────── -->
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=FF2E92&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Hadiah+%F0%9F%91%8B;CS+Sophomore;Frontend+%2B+Fullstack+Builder;Learning+the+why+behind+the+how" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=FF2E92&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Hadiah+%F0%9F%91%8B;CS+Junior;Frontend+%2B+Fullstack+Builder;Learning+the+why+behind+the+how" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -47,7 +47,7 @@
 
 <div align="justify">
 
-A **Computer Science sophomore** who treats learning like a main quest. My philosophy: `you must feel connected to the stuff you build.`
+A **Computer Science junior** who treats learning like a main quest. My philosophy: `you must feel connected to the stuff you build.`
 
 I care less about how many things I've built and more about how **deeply I understand them** — the *why* behind every concept, the *how* beneath every abstraction. Whether it's low-level memory management or front-end polish, I like knowing what's happening under the hood.
 
