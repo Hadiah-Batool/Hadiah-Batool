@@ -181,10 +181,10 @@ At the moment I'm deep in the `web ecosystem` (React, Next.js, TypeScript, Supab
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Hadiah-Batool&theme=dark&background=0D0D0D&ring=FF2E92&fire=FF2E92&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2E92&sideLabels=FF2E92&dates=FFFFFF&hide_border=true" alt="GitHub Streak" height="170"/></a>
 
 <img src="assets/images/contributions.png" width="32%" alt="Contributions" />
+<br/><br/>
 
-<a href="https://github.com/caiquegomesdev/github-readme-activity-graph">
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hadiah-Batool&custom_title=My%20Contributions&hide_border=false&theme=high-contrast&border_color=FF2E92&bg_color=transparent&radius=16&area_color=FF2E92&area=true&point=ffffff&line=FF2E92&days=10&text_color=ffffff&title_color=ffffff" alt="Contribution Graph" />
-</a>
+<!-- Built daily by .github/workflows/contributions.yml -->
+<img src="https://raw.githubusercontent.com/Hadiah-Batool/Hadiah-Batool/output/contributions.svg" width="90%" alt="Contribution graph" />
 
 </div>
 
