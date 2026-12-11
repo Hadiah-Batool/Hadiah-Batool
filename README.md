@@ -12,7 +12,7 @@
 <div align="center">
 
 <a href="https://github.com/Hadiah-Batool?tab=repositories">
-<img width="120px" alt="Stars" title="Stars" src="https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=star&color=000000&labelColor=FF2E92&logoColor=ffffff&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/Hadiah-Batool" />
+<img width="120px" alt="Stars" title="Stars" src="https://custom-icon-badges.demolab.com/github/stars/Hadiah-Batool?logo=star&color=000000&labelColor=FF2E92&logoColor=ffffff&label=Stars&style=for-the-badge" />
 </a>
 <a href="https://github.com/Hadiah-Batool?tab=repositories">
 <img width="111px" alt="Forks" title="Forks" src="https://custom-icon-badges.demolab.com/github/forks/Hadiah-Batool/Hadiah-Batool?color=000000&logo=fork&style=for-the-badge&logoColor=white&labelColor=FF2E92" />
